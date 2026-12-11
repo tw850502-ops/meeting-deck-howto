@@ -153,7 +153,7 @@ header{position:relative}
   <span class="kicker">南港 CDC 防疫中心興建工程 · 工地團隊</span>
   <h1>週會簡報生成器更新說明</h1>
   <p class="sub">不用安裝任何東西，解壓縮、按兩下就能用。照著下面一步一步做，第一次大約 10 分鐘。示意圖裡<b style="color:var(--hi)">黃色閃動框</b>就是要按的地方。步驟上標「管理者」的，一般同仁可以跳過。</p>
-  <div class="pkg"><span class="ico zp">ZIP</span><span><b>週會簡報生成器_v1.16.0_完整版.zip</b><br><small>安裝包請向品管組（管理者）索取，用公司 Email 或 LINE 傳給你</small></span></div>
+  <div class="pkg"><span class="ico zp">ZIP</span><span><b>週會簡報生成器_v1.16.1_完整版.zip</b><br><small>安裝包請向品管組（管理者）索取，用公司 Email 或 LINE 傳給你</small></span></div>
   <div class="meter" aria-hidden="true"><i id="meter"></i></div>
  </div>
 </header>
@@ -185,7 +185,7 @@ header{position:relative}
 
 <footer class="band">
  <div class="wrap">
-  <p>適用版本：週會簡報生成器 v1.16.0（115.12.08）。所有資料存在你自己電腦的「週報生成器資料」資料夾，不上雲端。</p>
+  <p>適用版本：週會簡報生成器 v1.16.1（115.12.11）。所有資料存在你自己電腦的「週報生成器資料」資料夾，不上雲端。</p>
   <p>豐譽營造 · 南港 CDC 防疫中心興建工程 品管組</p>
  </div>
 </footer>
@@ -202,10 +202,10 @@ const STEPS = [
  { short:'準備', who:'all', title:'先拿到安裝包',
    pic: `<div class="win">${winBar('Outlook － 收件匣')}
      <div style="padding:14px 16px">
-      <div style="font-weight:700;margin-bottom:4px">週會簡報生成器 v1.16.0 安裝包</div>
+      <div style="font-weight:700;margin-bottom:4px">週會簡報生成器 v1.16.1 安裝包</div>
       <div class="mut" style="font-size:12.5px;margin-bottom:12px">寄件者：品管組</div>
       <div>大家好，附件是週會簡報生成器，請存到自己電腦的桌面後解壓縮使用。</div>
-      <div class="file hot" style="margin-top:14px;border:1px solid #e3e6ea;width:max-content;max-width:100%"><span class="ico zp">ZIP</span>週會簡報生成器_v1.16.0_完整版.zip<span class="n">1</span></div>
+      <div class="file hot" style="margin-top:14px;border:1px solid #e3e6ea;width:max-content;max-width:100%"><span class="ico zp">ZIP</span>週會簡報生成器_v1.16.1_完整版.zip<span class="n">1</span></div>
      </div></div>`,
    body: `<ol><li>向品管組要<b>週會簡報生成器的安裝包</b>（一個 .zip 檔）。</li>
      <li>把附件<b>存到桌面</b>。</li></ol>
@@ -213,7 +213,7 @@ const STEPS = [
  { short:'解壓縮', who:'all', title:'解壓縮到桌面',
    pic: `<div class="win">${winBar('桌面')}
      <div class="files" style="position:relative">
-      <div class="file hot"><span class="ico zp">ZIP</span>週會簡報生成器_v1.16.0_完整版.zip<small>壓縮的資料夾</small><span class="n">1</span></div>
+      <div class="file hot"><span class="ico zp">ZIP</span>週會簡報生成器_v1.16.1_完整版.zip<small>壓縮的資料夾</small><span class="n">1</span></div>
       <div class="menu" style="left:46%;top:40px"><div>開啟</div><div class="on hot" style="position:relative">全部解壓縮…<span class="n">2</span></div><hr><div>傳送到</div><div>內容</div></div>
       <div style="height:120px"></div>
      </div></div>`,
@@ -237,7 +237,7 @@ const STEPS = [
      <div class="note"><b>跳出防火牆詢問？</b>按「取消」就好，不影響使用（預設只給這台電腦自己用）。</div>`},
  { short:'不要關', who:'all', title:'黑色視窗開著，網頁自己會跳出來',
    pic: `<div class="win dark">${winBar('C:\\Windows\\System32\\cmd.exe')}
-     <div class="con">週會簡報生成器 v1.16.0
+     <div class="con">週會簡報生成器 v1.16.1
 <span class="c">資料夾：</span>C:\\Users\\同仁\\Desktop\\週會簡報生成器\\週報生成器資料
 <span class="g">✓ 已啟動</span>
 <span class="y">請用瀏覽器打開：http://localhost:3000</span>
@@ -274,7 +274,7 @@ const STEPS = [
      <div class="note tip"><b>Excel 框選也能直接貼</b>在 Excel 框選範圍按 <span class="k">Ctrl</span>＋<span class="k">C</span>，回來把滑鼠移到虛線框上按 <span class="k">Ctrl</span>＋<span class="k">V</span>。3-2 自主檢查的框會直接讀儲存格填進表格（最準）；照片格會變成一張表格圖片。</div>
      <div class="note"><b>照片放反了</b>照片下面有「◀ 往前」「往後 ▶」可以調順序。3-2 的「檢查項目」用下拉選單選，清單沒有的選「其他（自行輸入）」。</div>
      <div class="note tip"><b>自主檢查、安全觀測會自動幫你填</b>自主檢查貼 Google 試算表網址按「抓本週資料」；3-4 安全觀測直接上傳監測系統匯出的 Excel。</div>
-     <div class="note"><b>3-5、3-6 照範例頁排好</b>3-5 填「安全觀測最大值一覽表」（每種儀器一列，只填最大的那一支），右邊放配置圖；3-6 放本週監測報表截圖和配置圖，寫結論及說明。右上角的觀測日期只有一個，儀器、配置圖、說明下週會沿用。</div>
+     <div class="note"><b>3-5、3-6 照範例頁排好</b>3-5 填「安全觀測最大值一覽表」（每種儀器一列，只填最大的那一支），右上角是觀測日期，右邊放配置圖；3-6 放本週監測報表截圖和配置圖，寫結論及說明（不另外加日期）。儀器、配置圖、說明下週會沿用。</div>
      <div class="note warn"><b>辨識一定會有錯</b>黃底的格子請特別核對，勾「核對無誤」才能送出。</div>`},
  { short:'送出', who:'all', title:'先存草稿，確定了再送出',
    pic: browser('localhost:3000/#/upload/3', appShell(3, `${topBar()}
