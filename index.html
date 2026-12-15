@@ -153,7 +153,7 @@ header{position:relative}
   <span class="kicker">南港 CDC 防疫中心興建工程 · 工地團隊</span>
   <h1>週會簡報生成器更新說明</h1>
   <p class="sub">不用安裝任何東西，解壓縮、按兩下就能用。照著下面一步一步做，第一次大約 10 分鐘。示意圖裡<b style="color:var(--hi)">黃色閃動框</b>就是要按的地方。步驟上標「管理者」的，一般同仁可以跳過。</p>
-  <div class="pkg"><span class="ico zp">ZIP</span><span><b>週會簡報生成器_v1.16.1_完整版.zip</b><br><small>安裝包請向品管組（管理者）索取，用公司 Email 或 LINE 傳給你</small></span></div>
+  <div class="pkg"><span class="ico zp">ZIP</span><span><b>週會簡報生成器_v1.17.0_完整版.zip</b><br><small>安裝包請向品管組（管理者）索取，用公司 Email 或 LINE 傳給你</small></span></div>
   <div class="meter" aria-hidden="true"><i id="meter"></i></div>
  </div>
 </header>
@@ -185,7 +185,7 @@ header{position:relative}
 
 <footer class="band">
  <div class="wrap">
-  <p>適用版本：週會簡報生成器 v1.16.1（115.12.11）。所有資料存在你自己電腦的「週報生成器資料」資料夾，不上雲端。</p>
+  <p>適用版本：週會簡報生成器 v1.17.0（115.12.15）。所有資料存在你自己電腦的「週報生成器資料」資料夾，不上雲端。</p>
   <p>豐譽營造 · 南港 CDC 防疫中心興建工程 品管組</p>
  </div>
 </footer>
@@ -202,18 +202,19 @@ const STEPS = [
  { short:'準備', who:'all', title:'先拿到安裝包',
    pic: `<div class="win">${winBar('Outlook － 收件匣')}
      <div style="padding:14px 16px">
-      <div style="font-weight:700;margin-bottom:4px">週會簡報生成器 v1.16.1 安裝包</div>
+      <div style="font-weight:700;margin-bottom:4px">週會簡報生成器 v1.17.0 安裝包</div>
       <div class="mut" style="font-size:12.5px;margin-bottom:12px">寄件者：品管組</div>
       <div>大家好，附件是週會簡報生成器，請存到自己電腦的桌面後解壓縮使用。</div>
-      <div class="file hot" style="margin-top:14px;border:1px solid #e3e6ea;width:max-content;max-width:100%"><span class="ico zp">ZIP</span>週會簡報生成器_v1.16.1_完整版.zip<span class="n">1</span></div>
+      <div class="file hot" style="margin-top:14px;border:1px solid #e3e6ea;width:max-content;max-width:100%"><span class="ico zp">ZIP</span>週會簡報生成器_v1.17.0_完整版.zip<span class="n">1</span></div>
      </div></div>`,
    body: `<ol><li>向品管組要<b>週會簡報生成器的安裝包</b>（一個 .zip 檔）。</li>
      <li>把附件<b>存到桌面</b>。</li></ol>
-     <div class="note tip"><b>電腦不用另外裝程式</b>安裝包裡已經附了執行用的元件，公司電腦也能直接用，不用找 IT 裝軟體。</div>`},
+     <div class="note tip"><b>電腦不用另外裝程式</b>安裝包裡已經附了執行用的元件，公司電腦也能直接用，不用找 IT 裝軟體。</div>
+     <div class="note warn"><b>新電腦一定要拿「完整版」</b>檔名有「完整版」的才是安裝包（約 60 MB，裡面有 node 資料夾）。檔名有「更新包」的只給已經裝好的電腦升級用，新電腦解壓縮更新包會出現「找不到 Node.js」。</div>`},
  { short:'解壓縮', who:'all', title:'解壓縮到桌面',
    pic: `<div class="win">${winBar('桌面')}
      <div class="files" style="position:relative">
-      <div class="file hot"><span class="ico zp">ZIP</span>週會簡報生成器_v1.16.1_完整版.zip<small>壓縮的資料夾</small><span class="n">1</span></div>
+      <div class="file hot"><span class="ico zp">ZIP</span>週會簡報生成器_v1.17.0_完整版.zip<small>壓縮的資料夾</small><span class="n">1</span></div>
       <div class="menu" style="left:46%;top:40px"><div>開啟</div><div class="on hot" style="position:relative">全部解壓縮…<span class="n">2</span></div><hr><div>傳送到</div><div>內容</div></div>
       <div style="height:120px"></div>
      </div></div>`,
@@ -234,10 +235,11 @@ const STEPS = [
    body: `<ol><li>打開「週會簡報生成器」資料夾。</li>
      <li>找到 <span class="k">啟動.bat</span>，<b>按兩下</b>。</li></ol>
      <div class="note"><b>跳出「Windows 已保護您的電腦」？</b>按「其他資訊」→「仍要執行」。</div>
-     <div class="note"><b>跳出防火牆詢問？</b>按「取消」就好，不影響使用（預設只給這台電腦自己用）。</div>`},
+     <div class="note"><b>跳出防火牆詢問？</b>按「取消」就好，不影響使用（預設只給這台電腦自己用）。</div>
+     <div class="note warn"><b>黑色視窗說「找不到 Node.js」？</b>資料夾裡少了 node 資料夾，代表你解壓縮的是「更新包」。請改拿「完整版」重新解壓縮。</div>`},
  { short:'不要關', who:'all', title:'黑色視窗開著，網頁自己會跳出來',
    pic: `<div class="win dark">${winBar('C:\\Windows\\System32\\cmd.exe')}
-     <div class="con">週會簡報生成器 v1.16.1
+     <div class="con">週會簡報生成器 v1.17.0
 <span class="c">資料夾：</span>C:\\Users\\同仁\\Desktop\\週會簡報生成器\\週報生成器資料
 <span class="g">✓ 已啟動</span>
 <span class="y">請用瀏覽器打開：http://localhost:3000</span>
@@ -262,6 +264,21 @@ const STEPS = [
      <li>選你負責的那一段，就會打開那一段的填寫畫面。</li></ol>
      <div class="note"><b>選單上的標記</b><span class="chip s">已交</span> 已送出、<span class="chip d">填寫中</span> 存了草稿、<span class="chip e">未交</span> 還沒動。</div>
      <div class="note tip"><b>週報、月報都是 15 個小段</b>從 1-1 晴雨表、施工人力到第六章正龍工程進度報告。不用選「你是誰」，每個人都可以填任何一段。</div>`},
+ { short:'帶入簡報', who:'all', title:'別人做好 PowerPoint？上傳就自動填',
+   pic: browser('localhost:3000/#/upload/3', appShell(3, `${topBar()}
+      <div class="card" style="background:#F4F8FB"><h4>從簡報帶入</h4>
+       <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span class="pill p hot" style="padding:5px 12px">選擇 PowerPoint 檔（.pptx）<span class="n">1</span></span><span class="mut" style="font-size:12px">只會填進畫面，不會直接存檔</span></div>
+       <div style="margin-top:8px;font-size:12.5px;line-height:1.7"><b>已從「1151111週會簡報.pptx」帶入（還沒存檔）：</b>
+        <div class="ok">✓ 材料送驗 3 項</div><div class="ok">✓ 自主檢查 8 筆</div><div style="color:#b26a00;font-weight:700">！ 第 23 頁的圖是 GIF，請自己補</div></div></div>
+      <div class="card"><h4>3-2 材料暨廠商資格進度回報</h4>
+       <div class="hot" style="position:relative;border-radius:6px"><div class="fld"><span>材料送驗</span><i>鋼筋 SD420W 2 批</i></div><span class="n">2</span></div></div>
+      <div style="display:flex;justify-content:flex-end;margin-top:10px"><span class="pill hot" style="padding:6px 14px">儲存草稿<span class="n">3</span></span></div>`)),
+   body: `<ol><li>每一段填寫畫面<b>最上面</b>有「<b>從簡報帶入</b>」。按「選擇 PowerPoint 檔（.pptx）」，選別人已經做好的整份週會簡報。</li>
+     <li>系統會找出<b>這一段</b>的頁面，把數字、文字、照片填進下面的框框。看報告：<span class="ok">✓</span> 是帶進來的，<b style="color:#b26a00">！</b> 是要你自己處理的。</li>
+     <li>逐項核對，有錯直接改；確認後按「<b>儲存草稿</b>」才算數。</li></ol>
+     <div class="note warn"><b>還沒按儲存草稿就不算</b>帶入只是先填到畫面上，不會自動存檔。不想用的話，不要存、重新整理這一頁就回到原本的內容。</div>
+     <div class="note tip"><b>換下一段不用重選檔案</b>切到別的小段後，按「用「檔名」帶入這一段」就好（重新整理網頁後要再選一次）。</div>
+     <div class="note"><b>這些要自己補或確認</b>工區、歷史建築監測表的「已核對」勾選；照片上另外疊的文字、EMF／GIF 圖、做成表格的里程碑不會帶進來。只收 .pptx，舊的 .ppt 請先用 PowerPoint 另存成 .pptx。</div>`},
  { short:'填寫', who:'all', title:'填資料、貼截圖',
    pic: browser('localhost:3000/#/upload/3', appShell(3, `${topBar()}
       <div class="card"><h4>3-2 材料暨廠商資格進度回報</h4>
@@ -344,12 +361,14 @@ const FAQ = [
  ['匯入時說「已定稿，不能匯入」', '<p>那一期已經定稿鎖定了。請管理者先「重新開放修改」，或確認你交的是不是本週的檔案。</p>'],
  ['忘記管理者密碼', '<p>在主機那台電腦用 localhost:3000 打開，輸入密碼的視窗按「忘記密碼（清除）」，再重新設定。</p>'],
  ['沒有產生 PDF', '<p>這台電腦沒有裝 LibreOffice。打開 .pptx，用 PowerPoint「另存為 PDF」就好。</p>'],
- ['換電腦怎麼辦？', '<p>把整個「週會簡報生成器」資料夾（包含裡面的「週報生成器資料」）複製到新電腦即可。</p>'],
+ ['換電腦怎麼辦？', '<p>把整個「週會簡報生成器」資料夾（包含裡面的「週報生成器資料」）複製到新電腦即可。</p><p>如果是在新電腦重新安裝，要用「<b>完整版</b>」安裝包，不能用「更新包」。</p>'],
+ ['「完整版」和「更新包」差在哪？', '<p><b>完整版</b>：裡面有 node 資料夾（執行用的元件），新電腦第一次安裝用這個。</p><p><b>更新包</b>：只有新版程式，給已經裝好的電腦升級：在「上傳檔案」頁最下面的「程式更新」上傳，資料不會動。</p><p>新電腦解壓縮更新包，按「啟動.bat」會出現「找不到 Node.js」，改拿完整版就好。</p>'],
+ ['別人已經用 PowerPoint 做好整份簡報，可以不用重打嗎？', '<p>可以。在要填的那一段最上面按「從簡報帶入」，上傳 .pptx，系統會把這一段的內容填進畫面。請逐項核對後按「儲存草稿」才算數（見第 5 步）。</p>'],
 ];
 
 const rail = document.getElementById('rail'), pic = document.getElementById('pic');
 let cur = 0;
-rail.innerHTML = STEPS.map((s, i) => `${i===8?'<span class="sep">管理者 ▸</span>':''}<button type="button" data-i="${i}"><b>${i}</b>${s.short}</button>`).join('');
+rail.innerHTML = STEPS.map((s, i) => `${i===9?'<span class="sep">管理者 ▸</span>':''}<button type="button" data-i="${i}"><b>${i}</b>${s.short}</button>`).join('');
 document.getElementById('qs').innerHTML = FAQ.map(([q, a]) => `<details><summary>${q}</summary><div>${a}</div></details>`).join('');
 
 function show(i, push) {
